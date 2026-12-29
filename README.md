@@ -29,13 +29,13 @@ Repo ini bukan game utuh dan bukan server. Repo ini menjadi tempat referensi ter
 | `manifests/tables_and_lua.tsv` | 36.085 entri pemetaan bundle tabel dan Lua | 3,59 MB | Melacak lokasi bundle script dan tabel |
 | `manifests/shaders_materials.tsv` | 14.338 entri shader, compute, material, dan URP asset | 1,69 MB | Referensi riset grafis dan rendering |
 | `manifests/summary.json` | Ringkasan `matrixmanifest`, SHA-1 `index`, dan total per kategori | < 1 KB | Ringkasan cepat versi dump |
-| `manifests/document_files.tsv.gz` | Daftar file dari tabel `document/matrix/index` | < 1 KB | Referensi verifikasi patch `document` |
-| `engine/client_metadata.json` | Metadata EN 7.0.0, hash referensi SHA-256/SHA-1, dan ukuran lokal | < 2 KB | Mencocokkan versi client dan integritas hash |
+| `manifests/document_files.tsv.gz` | Daftar file dari tabel `document/matrix/index` | 7,21 MB | Referensi verifikasi patch `document` |
+| `engine/client_metadata.json` | Metadata EN 7.0.0, hash referensi SHA-256/SHA-1, dan ukuran lokal | 1,1 KB | Mencocokkan versi client dan integritas hash |
 | `engine/boot.config` | File `boot.config` bawaan Unity `2022.3.52f1c1` | < 1 KB | Referensi opsi startup engine |
-| `engine/urp_quality_settings.json` | Dump live seluruh field dan enum `RenderPipelineQualityManager` | ~6 KB | Referensi override grafis `lucia.dll` |
-| `engine/runtime_findings.md` | Catatan teknis runtime 7.0.0 | ~4 KB | Pegangan masalah AA/TAA/FSR/SGSR, 16x AF, mipmap karakter, stutter `XUi`, dan path mod `app.info` |
-| `scripts/pgr_bundles.py` | Utilitas dekripsi dan pembacaan bundle UnityFS PGR | ~48 KB | Dipakai saat membaca atau membedah file `.uab` |
-| `scripts/extract_asset.py` | CLI pencari indeks dan extractor bundle lokal | ~3 KB | Mencari aset di `manifests/` dan mengekstrak `.uab` lokal |
+| `engine/urp_quality_settings.json` | Dump live seluruh field dan enum `RenderPipelineQualityManager` | 6,1 KB | Referensi override grafis `lucia.dll` |
+| `engine/runtime_findings.md` | Catatan teknis runtime 7.0.0 | 3,4 KB | Pegangan masalah AA/TAA/FSR/SGSR, 16x AF, mipmap karakter, stutter `XUi`, dan path mod `app.info` |
+| `scripts/pgr_bundles.py` | Utilitas dekripsi dan pembacaan bundle UnityFS PGR | 51,6 KB | Dipakai saat membaca atau membedah file `.uab` |
+| `scripts/extract_asset.py` | CLI pencari indeks dan extractor bundle lokal | 2,6 KB | Mencari aset di `manifests/` dan mengekstrak `.uab` lokal |
 
 ## Yang tidak disimpan di repo ini
 
