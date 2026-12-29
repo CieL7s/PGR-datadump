@@ -1,0 +1,30 @@
+{
+  "client": "Punishing: Gray Raven EN (Global)",
+  "package": "com.kurogame.punishing.grayraven.en",
+  "projectId": "G143",
+  "applicationVersion": "7.0.0",
+  "patchVersion": "0.6.0",
+  "defaultBuild": "1843709",
+  "unityVersion": "2022.3.52f1c1",
+  "scriptBackend": "IL2CPP",
+  "graphicsApi": "Direct3D 11 (SM 5.0)",
+  "referenceHashesSha256": {
+    "PGR.exe": "b3213b4de3e8d96213ede299893853bacebb57ea78aba4a5ec6229f7e140684b",
+    "GameAssembly.dll": "a98a389487bf4ce8df2c14d908d5497120770d7bc3b6536f04a21f42fb92924d",
+    "PGR_Data/Plugins/KRSDK.dll": "ac5c2b2cec0f8e2105313e95a7ecbbeb3a7b532e0dc702374934c03aac8126d4"
+  },
+  "documentMatrix": {
+    "defaultIndexSha1": "ea32ecd0c1abf1383d8cb152e277e8d43e5acecd",
+    "launchSha1": "bdbbfcfa8c6273171da3a059e75fbd554427b5be",
+    "manifestBundle": "37ec7ceb97560217"
+  },
+  "localSizesObserved": {
+    "resourceMatrixFiles": 111853,
+    "resourceMatrixMB": 92238,
+    "documentMatrixFiles": 4454,
+    "documentMatrixMB": 5881.1,
+    "tablesTsvCount": 1274,
+    "tablesTsvMB": 45.5
+  },
+  "note": "No game binaries, .uab bundles, audio/video files, or credentials are included in this repository."
+}

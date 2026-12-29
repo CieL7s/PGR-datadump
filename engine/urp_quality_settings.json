@@ -1,0 +1,149 @@
+{
+  "source": "Live IL2CPP reflection dump from UnityEngine.Rendering.Universal.RenderPipelineQualityManager.GetRuntimeData() (Haru.RenderPIpeline.Runtime.dll, EN 7.0.0)",
+  "settings": {
+    "AntiAliasingSetting": {
+      "EnableAntiAliasing": "bool (default: on)",
+      "ForwardAAMethod": "enum { None=0, FastApproximateAntialiasing=1, SubpixelMorphologicalAntiAliasing=2, TemporalAntiAliasing=3 } (stock PC: 1)",
+      "DeferredAAMethod": "enum { None=0, FastApproximateAntialiasing=1, SubpixelMorphologicalAntiAliasing=2, TemporalAntiAliasing=3 } (stock PC: 2/3)",
+      "MaxHistoryWeight": "float (0.95)",
+      "MinHistoryWeight": "float (0.7)",
+      "MotionScaleToHistoryWeight": "float (2000)",
+      "SharpenStrength": "float (stock: 0.5)",
+      "UseMotionVector": "bool (on)",
+      "TemporalAACatmullRom": "int (0)",
+      "TemporalAAJitterScale": "float (1)"
+    },
+    "RenderScaleSetting": {
+      "MaxVerticalResolution": "enum { StandardDefinition=480, QuarterHighDefinition=540, FiveHundredSixtyP=560, SixHundredP=600, SixHundredEightyP=680, HighDefinition=720, EightHundredP=800, NineHundredP=900, FullHD=1080, QuadHD=1440, UltraHD=2160 }",
+      "RenderScale": "float (1..1.4)",
+      "UpscaleMethod": "enum { None=0, FSR=1, SGSR=2 }",
+      "FsrShapness": "float (0)"
+    },
+    "ShadowSetting": {
+      "AdditionalLightsShadowmapResolution": "enum { _256=256, _512=512, _1024=1024, _2048=2048, _4096=4096 }",
+      "EnableShadow": "bool (on)",
+      "UsePrecent": "bool (on)",
+      "ShadowTicknessQuality": "enum { None=0, Low=1, High=2 }",
+      "MaxDistance": "float (150)",
+      "CascadeCount": "int (3)",
+      "CascadeSplit": "float[] (0.15, 0.40, 0.573, 0.574)",
+      "CascadeFrameUpdate": "int[] (0, 0, 0, 0)",
+      "CascadeSize": "int (2048)",
+      "LastBorder": "float (0.05)",
+      "DepthBias": "float (1)",
+      "NormalBias": "float (0)",
+      "ConservativeEnclosingSphere": "bool (off)",
+      "TransparentRecivedShadow": "bool (off)",
+      "EnableAdditionalShadow": "bool (off)",
+      "SoftShadow": "bool (on)",
+      "SoftShadowQuality": "enum { None=0, Low=1, Medium=2, High=3 }",
+      "ScreenSpaceShadowDownSample": "int (1)",
+      "AdditionalLightShadowsSupported": "bool (off)"
+    },
+    "SSAOSetting": {
+      "Enable": "bool (on)",
+      "AOMode": "enum { SSAO=0, XeGTAO=1 }",
+      "AOMethod": "enum { BlueNoise=0, InterleavedGradient=1 }",
+      "Downsample": "int (>=1 divisor; 0 crashes renderer via idiv)",
+      "NormalSamples": "enum { Low=0, Medium=1, High=2 }",
+      "Intensity": "float (1)",
+      "DirectLightingStrength": "float (1)",
+      "Radius": "float (0.25)",
+      "Samples": "enum { High=0, Medium=1, Low=2 }",
+      "BlurQuality": "enum { High=0, Medium=1, Low=2 }",
+      "Falloff": "float (100)",
+      "SampleCount": "int (-1)"
+    },
+    "CharacterShadowSetting": {
+      "EnableCharShadow": "bool (on)",
+      "ShadowBias": "float (0)",
+      "GlesShadowBias": "float (0.4)",
+      "PosRelatedBoundsMinExtent": "float (1.6)",
+      "PerFrameUpdateCount": "int (3..16)",
+      "MaxPerObjectShadowMapCount": "int (3..4)",
+      "MaxPerObjectShadowQuadCount": "int (10)",
+      "PerObjectShadowMapSliceSize": "int (512)",
+      "PerObjectShadowFadeOutDistanceStart": "float (30..50)",
+      "PerObjectShadowFadeOutDistanceEnd": "float (35..60)",
+      "PerObjectShadowMaxDistance": "float (60..100)",
+      "PerObjectShadowMaxVerticalDistance": "float (5)",
+      "MaxDistance": "float (35)",
+      "PerObjectShadowPCFQuality": "enum { Hard=0, Low=1, Medium=2 }"
+    },
+    "CapsuleIndirectShadowSetting": {
+      "Enable": "bool (on)",
+      "DownsampleFactor": "int (2)",
+      "MaxOcclusionDistanceMeters": "float (15)",
+      "IndirectConeAngle": "float (0.3927)",
+      "FadeAngleFromVertical": "float (1.0472)",
+      "DefaultMinVisibility": "float (0.1)",
+      "GlobalIntensity": "float (1)",
+      "MaxVisibleCapsules": "int (256)"
+    },
+    "LocalLightShadowSetting": {
+      "enabled": "bool (on)",
+      "baseTileSize": "int (1024)",
+      "forceCullDistance": "float (200)",
+      "envDynamicCasterCount": "int (6)",
+      "movableDynamicCasterCount": "int (2)",
+      "maxLightCount": "int (256)",
+      "cinematicDevice": "bool (off)"
+    },
+    "BloomQuality": {
+      "Active": "bool (on)",
+      "Scatter": "float (1)",
+      "SoftKnee": "float (1)",
+      "Threshold": "float (0.35)",
+      "Intensity": "float (0.5)",
+      "Downsample": "int (0)",
+      "MaxIterations": "int (5)"
+    },
+    "FluidMantleSetting": {
+      "Enable": "bool (on)",
+      "ActorMaskRes": "float (0.5..1)",
+      "NsRTRes": "float (128)",
+      "NsRTIterations": "int (32)"
+    },
+    "GodRaySetting": {
+      "EnableGodRay": "bool (on)",
+      "SampleLevel": "enum { Low=0, High=1 }",
+      "EnableNoise": "bool (off)",
+      "EnableCharShadow": "bool (on)"
+    },
+    "VolumetricFogSetting": {
+      "EnableVolumetricFog": "bool (on)"
+    },
+    "GrassInteractionSetting": {
+      "EnablePhysics": "bool (on)",
+      "RTResolution": "int (512)"
+    },
+    "LightingSetting": {
+      "AdditionalLightActive": "bool (on)",
+      "maxAdditionalLightDistance": "float (61.1..100)",
+      "AdditionalLightCountPerObjectLimit": "int (4)",
+      "maxAdditionalLightsCount": "int (16..60)",
+      "AdditionalLightFadeOutDistanceStart": "float (40..90)",
+      "AdditionalLightFadeOutRange": "float (10)",
+      "ActiveRealTimeAreaLight": "bool (off)",
+      "AdditionalLightsRenderingMode": "enum { Disabled=0, PerPixel_Volume=1, PerPixel_ClusterAll=2, PerPixel_ClusterOnlyTransparent=3 }",
+      "WaterQuality": "enum { Low=3, Middle=2, High=1, Ultra=0 }",
+      "AdditionalCharacterLighting": "bool (off)"
+    },
+    "MonsterDamageDecalSetting": {
+      "maxDecalsPerMonster": "int (9)",
+      "cellResolution": "int (256)"
+    },
+    "ReflectionQualityData": {
+      "ActiveReflectionProbe": "bool (on)",
+      "ActiveIBLReflection": "bool (on)",
+      "ActivePlanReflection": "bool (off)",
+      "ActiveScreenSpaceReflection": "bool (off)"
+    },
+    "RoleQualitySetting": {
+      "RenderDeferredCharacterOutline": "bool (on)"
+    },
+    "SceneQualitySetting": {
+      "TransparentReciveShadow": "bool (off)"
+    }
+  }
+}

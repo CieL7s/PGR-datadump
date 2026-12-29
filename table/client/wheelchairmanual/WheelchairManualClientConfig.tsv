@@ -1,0 +1,35 @@
+Key	Values[1]	Values[2]
+PlanTitle	Phase {0}	
+CommonProcessLabel	{0}/{1}	
+WheelchairManualBpExp	1106	
+PlanLockTips	Phase not available	
+TotalDrawCount	<size=30><color=#5b626e>Researched: </color></size>{0}<color=#5b626e></color>	
+GuideActivityTimeLabel	In Progress: {0}	
+ShowItemGroup	2	
+PlanSecondTitle	{0} {1}/{2}	
+BpLevelMaxProgressLabel	MAX	
+ActivityGuideProcessLabel	<color=#0f70bc>{0}</color>/{1}	
+PanelAssetCountColor	ffffffff	000000ff
+GuideGridFadeInAnimInterval	0.1	
+GiftPackGridFadeInAnimInterval	0.1	
+TeachingStageLockTips	You have not completed the previous stage yet	
+ExMainEntranceBubbleText	Character	
+ExmainEntranceBubbleResPath	Assets/Product/Ui/Prefab/CommonRewardLeftTips.prefab	
+BpBuyCountdownFormat	Ends in: {0}	
+BpLimitedTag	Time-limited	
+BpLimitedBuyTag	Limited-Time Offer	
+BpPurchasePermanentTip	[Advanced Protocol] Permanently claimable after purchase	
+BpUnlockLabel	Tap To Unlock	
+BpSaleEndedLabel	No Longer Available	
+BpSaleEndedTip	Advanced Protocol is no longer available	
+BpBuyUnavailableTip	Advanced Protocol is currently unavailable for purchase	
+BpBuyLabel	Purchase	
+BpOwnedLabel	Owned	
+BpUnavailableLabel	Unavailable	
+PlanLimitedRewardTips	Limited-time rewards expire in {0}	913
+CoreRewardTitle	Core Reward	
+CoreRewardBubbleRewardId	704007	
+BpSwitchTip	Tap to switch between Protocols	
+BpPastRewardTip	<color=#FF8673>Rewards from purchased protocols</color> are retained and will be collected together with your current rewards.	
+LottoCountdownFormat	Ends in: {0}	
+LimitedRewardCountdownFormat	Limited-Time Reward: {0}	

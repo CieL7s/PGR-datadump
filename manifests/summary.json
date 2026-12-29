@@ -1,0 +1,28 @@
+{
+  "client": "EN (Global)",
+  "version": "7.0.0",
+  "build": "1843709",
+  "unity_version": "2022.3.52f1c1",
+  "manifest_version_tag": "7.0",
+  "document_index_sha1": "ea32ecd0c1abf1383d8cb152e277e8d43e5acecd",
+  "document_index_size": 9618304,
+  "document_matrix_manifest_file": "37ec7ceb97560217",
+  "document_matrix_manifest_sha1": "8a2e13d9cca94332074815fafbe3de137cb88d4e",
+  "document_matrix_manifest_size": 4529865,
+  "bundles_total": 89059,
+  "assets_total": 188950,
+  "document_index_mapped_bundles": 5301,
+  "resource_index_mapped_bundles": 0,
+  "document_file_table_entries": 3,
+  "resource_file_table_entries": 0,
+  "categories": {
+    "other": 88991,
+    "ui_textures": 2965,
+    "characters_models": 39313,
+    "audio_movies": 5318,
+    "shaders_materials": 14338,
+    "wallpapers_bg": 8821,
+    "tables_and_lua": 36085
+  },
+  "note": "Raw .uab/.usm/.acb binaries and GameAssembly.dll/UnityPlayer.dll are intentionally excluded (92+ GB)."
+}
