@@ -9,6 +9,7 @@ Digunakan sebagai referensi data pendamping untuk [RielsLaunchers](https://githu
 | Folder / File | Isi | Ukuran |
 |---|---|---|
 | `table/` | **1.274** tabel game otoritatif `.tsv` (item, karakter, stage, story, shop, gacha, emoji, portrait, BigWorld, dll.) | ~45.5 MB |
+| `lua/` | **12.207** script Lua plain-text EN 7.0.0 dari bundle client (`matrix`: `10.643`, `dlcfight`: `1.500`, `launch`: `64`, `0` bytecode) + `provenance.json` | ~78.8 MB |
 | `manifests/summary.json` | Ringkasan `matrixmanifest` (`37ec7ceb97560217`), SHA-1 `index`, dan hitungan per kategori | < 1 KB |
 | `manifests/all_assets.tsv.gz` | Seluruh **188.950** path aset logis → nama bundle (dari **89.059** bundle `matrix`) | ~2.1 MB |
 | `manifests/wallpapers_bg.tsv` | Login/lobby backgrounds, CG, loading screen, Spine, cutscene, `Scene3DPrefab` (**8.821** entri) | ~0.73 MB |

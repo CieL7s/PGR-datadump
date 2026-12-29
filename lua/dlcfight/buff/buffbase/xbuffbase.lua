@@ -1,0 +1,54 @@
+local Base = require("Common/XFightBase")
+---所有Buff脚本的基类
+---@class XBuffBase : XFightBase
+---@field _uuid number buff目标NpcUUID
+---@field _casterUUID number 施加buff的NpcUUID
+---@field _buffId number buff配置Id
+---@field _buffUUID number buff运行时的UUID
+local XBuffBase = XClass(Base,"XBuffBase")
+
+--region 脚本生命周期
+function XBuffBase:_BaseInit() --初始化
+    self._uuid = self._proxy:GetSelfBuffNpcUUID()
+    self._casterUUID = self._proxy:GetSelfBuffCasterNpcUUID()
+    self._buffId = self._proxy:GetSelfBuffId()
+    self._buffUUID = self._proxy:GetSelfBuffUUID()
+    self:InitLuaEvent()
+    self:InitEventCallBackRegister()
+end
+
+---[镜像端兼容] 镜像端buff脚本不执行初始化（XBuff.DeserializeScript：注释原话"镜像端不初始化脚本，等GainControl自己初始化"），
+---_uuid/_casterUUID/_buffId 均为 nil；镜像端仅 NpcChangeDamageBeforeCalc 会被 C# 自动注册回调
+---（XBuff.AutoRegisterScriptEvents），故在基类这里懒取一次，子类第一行调 Base.ChangeDamageBeforeCalc 后即可用。
+---注意 GetSelfBuffNpcUUID 在 Npc 未绑定时返回 0，0 在 lua 中为真值，需显式排除以便下次事件重试。
+function XBuffBase:ChangeDamageBeforeCalc(eventArgs)
+    if not self._uuid or self._uuid == 0 then
+        self._uuid = self._proxy:GetSelfBuffNpcUUID()
+        self._casterUUID = self._proxy:GetSelfBuffCasterNpcUUID()
+        self._buffId = self._proxy:GetSelfBuffId()
+        self._buffUUID = self._proxy:GetSelfBuffUUID()
+    end
+    Base.ChangeDamageBeforeCalc(self, eventArgs)
+end
+
+---@param dt number @ delta time 
+function XBuffBase:Update(dt)
+    Base.Update(self, dt)
+end
+
+---@param eventType number
+---@param eventArgs userdata
+function XBuffBase:HandleEvent(eventType, eventArgs)
+    Base.HandleEvent(self, eventType, eventArgs)
+end
+
+function XBuffBase:HandleLuaEvent(eventType, eventArgs)
+    Base.HandleLuaEvent(self, eventType, eventArgs)
+end
+
+function XBuffBase:Terminate()
+    Base.Terminate(self)
+end
+--endregion
+
+return XBuffBase

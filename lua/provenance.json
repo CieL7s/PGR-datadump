@@ -1,0 +1,36 @@
+{
+  "client": "EN (Global) 7.0.0",
+  "build": "1843709",
+  "total_files": 12207,
+  "total_bytes": 82644051,
+  "bytecode_files": 0,
+  "groups": {
+    "matrix": {
+      "bundle_file": "e6b53fac297abd1a.uab",
+      "bundle_scope": "document",
+      "bundle_size": 17707715,
+      "bundle_sha1": "f580cd374771b31617d6c93cbc66711c51659c2c",
+      "files": 10643,
+      "bytes": 68222995,
+      "bytecode_files": 0
+    },
+    "dlcfight": {
+      "bundle_file": "7b91e1ffc5d8b589.uab",
+      "bundle_scope": "document",
+      "bundle_size": 3645399,
+      "bundle_sha1": "f5833686740a2a5e20226affb88e62f8a5d87172",
+      "files": 1500,
+      "bytes": 13898405,
+      "bytecode_files": 0
+    },
+    "launch": {
+      "bundle_file": "59507b0cd8f6e42f.uab",
+      "bundle_scope": "document",
+      "bundle_size": 138012,
+      "bundle_sha1": "f4e9c967f26123e340eaf109e786567f21840408",
+      "files": 64,
+      "bytes": 522651,
+      "bytecode_files": 0
+    }
+  }
+}
